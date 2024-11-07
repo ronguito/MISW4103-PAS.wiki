@@ -10,10 +10,10 @@
 | [F02E02](F02#F02E02) | 
 | [F02E03](F02#F02E03) | 
 | [F02E04](F02#F02E04) | 
-| [F03E01](F03#F03E01) | 
-| [F03E02](F03#F03E02) | 
-| [F03E03](F03#F03E03) | 
-| [F03E04](F03#F03E04) |
+| [F03E01](F03#F03E01) | Crear un nuevo post en estado de borrador
+| [F03E02](F03#F03E02) | Publicar un post
+| [F03E03](F03#F03E03) | Modificar un post publicado
+| [F03E04](F03#F03E04) | Eliminar un post publicado
 | [F04E01](F04#F04E01) | 
 | [F04E02](F04#F04E02) | 
 | [F04E03](F04#F04E03) | 
