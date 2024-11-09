@@ -4,12 +4,12 @@
 |--|--
 | [F01E01](F01#F01E01) | Configurar el título del sitio
 | [F01E02](F01#F01E02) | Configurar la descripción del sitio
-| [F01E03](F01#F01E03) | Cambiar el favicon del sitio y verificar que se actualice en el navegador
-| [F01E04](F01#F01E04) | Configurar la cuenta social de facebook del sitio
-| [F02E01](F02#F02E01) | 
-| [F02E02](F02#F02E02) | 
-| [F02E03](F02#F02E03) | 
-| [F02E04](F02#F02E04) | 
+| [F01E03](F01#F01E03) | Cambiar color de los botones
+| [F01E04](F01#F01E04) | Cambiar color de fondo de la pagina
+| [F02E01](F02#F02E01) | Agregar un nuevo suscriptor
+| [F02E02](F02#F02E02) | Intentar agregar un suscriptor con un correo electrónico duplicado
+| [F02E03](F02#F02E03) | Modificar la información de un suscriptor
+| [F02E04](F02#F02E04) | Eliminar a un suscriptor
 | [F03E01](F03#F03E01) | Crear un nuevo post en estado de borrador
 | [F03E02](F03#F03E02) | Publicar un post
 | [F03E03](F03#F03E03) | Modificar un post publicado
