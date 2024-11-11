@@ -14,11 +14,11 @@
 | [F03E02](F03#F03E02) | Publicar un post
 | [F03E03](F03#F03E03) | Modificar un post publicado
 | [F03E04](F03#F03E04) | Eliminar un post publicado
-| [F04E01](F04#F04E01) | 
-| [F04E02](F04#F04E02) | 
-| [F04E03](F04#F04E03) | 
-| [F04E04](F04#F04E04) |
-| [F05E01](F05#F05E01) | 
-| [F05E02](F05#F05E02) | 
-| [F05E03](F05#F05E03) | 
-| [F05E04](F05#F05E04) | 
+| [F04E01](F04#F04E01) | Crear un nueva pagina en estado de borrador
+| [F04E02](F04#F04E02) | Publicar una pagina
+| [F04E03](F04#F04E03) | Modificar el enlace de una pagina publicada
+| [F04E04](F04#F04E04) | Eliminar una pagina publicada
+| [F05E01](F05#F05E01) | Crear un nuevo tag
+| [F05E02](F05#F05E02) | Agregar una etiqueta a un post
+| [F05E03](F05#F05E03) | Editar tag
+| [F05E04](F05#F05E04) | Elimina tag
