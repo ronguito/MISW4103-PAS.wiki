@@ -4,6 +4,7 @@
 
 ### 1. **Código de los escenarios(60 puntos)**
 - [ ] Definición de los escenarios
+- [ ] Estudiar herramientas de generación de datos
 - [ ] En el readme se detallan las instrucciones para ejecutar los escenarios.
 
 ---
