@@ -93,7 +93,7 @@ En nuestra experiencia con Ghost:
 
 En general, la elección depende del entorno y la complejidad de los cambios observados en las pruebas de regresión visual.
 
-**Diferencias visuales:**
+## Diferencias visuales
 Se reportan 5 incidencias o issues visuales.
 1. [Incidencia visual menú usuario](https://github.com/ronguito/MISW4103-PAS/issues/17)
 2. [Incidencia visual Menú Izquierdo](https://github.com/ronguito/MISW4103-PAS/issues/16) 
