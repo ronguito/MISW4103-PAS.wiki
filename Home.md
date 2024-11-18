@@ -54,6 +54,45 @@ tiempos de espera y manejo de sesiones.
 
 Por otro lado, Kraken es una opción amigable y menos propensa a errores por tiempos de carga, con una sintaxis cercana a lenguaje hablado, lo que
 lo hace una alternativa sólida para pruebas menos complejas o en equipos con menor experiencia técnica.
+
+# Análisis de Herramientas de Pruebas de Regresión Visual: BackstopJS vs ResembleJS
+
+## BackstopJS
+
+**Pros:**
+- **Fácil configuración:** Permite configuraciones rápidas con un archivo JSON o JS.
+- **Integración completa:** Compatible con diversos navegadores a través de Puppeteer o Playwright.
+- **Informes visuales detallados:** Genera reportes HTML con capturas de pantalla que muestran claramente las diferencias.
+- **Automatización eficiente:** Funciona bien para pruebas integradas en pipelines CI/CD.
+- **Comparación visual robusta:** Detecta cambios precisos, incluso en píxeles individuales.
+
+**Contras:**
+- **Pesado para cambios menores:** Al ser muy preciso, puede generar falsos positivos ante cambios menores (como ajustes de tipografía).
+- **Requiere ajustes en entornos dinámicos:** Problemas al trabajar con aplicaciones que tienen contenido dinámico o animaciones frecuentes cómo ghost.
+- **Dependencias:** Puede tener problemas con instalaciones en sistemas con configuraciones complejas o restricciones (e.g., WSL).
+
+## ResembleJS
+
+**Pros:**
+- **Ligero y flexible:** Fácil de integrar en cualquier flujo de pruebas JavaScript, no depende de un entorno específico.
+- **Configuración simplificada:** Menos sobrecarga de configuración en comparación con herramientas más complejas como BackstopJS.
+- **Personalización del umbral de comparación:** Permite ajustar la sensibilidad para ignorar cambios menores o esperados.
+- **Sin dependencias externas pesadas:** No requiere Puppeteer o Playwright, lo que lo hace más liviano.
+
+**Contras:**
+- **Informes básicos:** No genera reportes tan detallados ni visualmente atractivos como BackstopJS.
+- **Menos automatización:** Carece de automatizaciones integradas para pruebas de regresión a gran escala.
+- **Menor integración con CI/CD:** Requiere trabajo adicional para integrarse completamente en pipelines automatizados.
+- **Análisis visual limitado:** Puede ser menos preciso en comparación visual en escenarios complejos o cambios de diseño significativos.
+
+## Análisis de Uso en Ghost (Versiones 4.5 vs 5.96)
+
+En nuestra experiencia con Ghost:
+- **BackstopJS** permitió identificar diferencias más precisas entre versiones, pero requirió varios ajustes debido a los cambios dinámicos de la UI.
+- **ResembleJS** fue más sencillo de configurar, pero se quedó corto en la detección de algunos cambios complejos que BackstopJS sí logró capturar.
+
+En general, la elección depende del entorno y la complejidad de los cambios observados en las pruebas de regresión visual.
+
  
 
 
