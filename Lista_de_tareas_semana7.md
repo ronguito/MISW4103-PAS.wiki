@@ -5,6 +5,8 @@
 ### 1. **Código de los escenarios(60 puntos)**
 - [ ] Definición de los escenarios
 - [ ] Estudiar herramientas de generación de datos
+- [ ] Modificar los scripts para que carguen los datos.
+- [ ] Generar los datos para cada uno de los escenarios.
 - [ ] En el readme se detallan las instrucciones para ejecutar los escenarios.
 
 ---
