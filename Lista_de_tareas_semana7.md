@@ -3,7 +3,7 @@
 ## Lista de Tareas
 
 ### 1. **Código de los escenarios(60 puntos)**
-- [ ] Definición de los escenarios
+- [x] Definición de los escenarios
 - [ ] Estudiar herramientas de generación de datos
 - [ ] Modificar los scripts para que carguen los datos.
 - [ ] Generar los datos para cada uno de los escenarios.
