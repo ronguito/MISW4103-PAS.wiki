@@ -6,11 +6,10 @@ Esta estrategia utiliza un dato predefinido para representar casos comunes y esp
 
 **Ejemplo en el JSON de configuración:**
 <br>
-`
-{
-    "description": "Configurar un título válido",
-    "strategy": "priori",
-    "data": "Introducción al SEO"
+`{<br>
+    "description": "Configurar un título válido",<br>
+    "strategy": "priori",<br>
+    "data": "Introducción al SEO"<br>
 }
 `
 Este JSON describe un escenario en el que el sistema valida un título usando un único dato predefinido.
