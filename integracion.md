@@ -36,3 +36,45 @@ Ejemplo en el JSON de configuración:
     "data": "string.alphanumeric"
 }
 ```
+
+### Integración de las estrategias en los escenarios de pruebas
+El uso de configuraciones en formato JSON permite integrar estas estrategias de manera estructurada, asegurando que cada escenario de prueba esté claramente definido y documentado. A continuación, se detalla cómo se distribuyen las estrategias en los diferentes escenarios:
+
+**Pruebas con datos válidos:**
+
+Se utilizan datos del pool de datos a-priori para verificar funcionalidad básica.
+Se introducen datos del pool pseudo aleatorio dinámico para simular entradas válidas pero variables.
+
+**Pruebas con datos inválidos:**
+
+Los datos generados en escenarios aleatorios evalúan la resistencia del sistema frente a entradas peligrosas.
+Los datos predefinidos del pool de datos a-priori aseguran que se validen casos conocidos de entradas inválidas.
+
+### Ventajas del enfoque basado en JSON
+El uso de configuraciones JSON permite:
+
+**Claridad y estructura: **Cada escenario está definido con una descripción, estrategia y datos asociados.
+**Escalabilidad: **Es fácil añadir nuevos casos de prueba sin afectar la organización existente.
+**Automatización:** Herramientas como Faker pueden integrarse para generar datos dinámicos directamente desde los JSON.
+
+Ejemplo de un conjunto de configuraciones JSON
+```
+[
+    {
+        "description": "Configurar un título válido",
+        "strategy": "priori",
+        "data": "Introducción al SEO"
+    },
+    {
+        "description": "Configurar un título válido",
+        "strategy": "dynamic_pool",
+        "data": "faker.lorem.sentence()"
+    },
+    {
+        "description": "Configurar un título inválido",
+        "strategy": "random",
+        "data": "<script>alert('malicioso')</script>"
+    }
+]
+```
+Estas configuraciones especifican cómo se implementan y ejecutan los escenarios de prueba, vinculando de manera clara cada estrategia con los datos necesarios para la validación del sistema. Además, se integran dentro de un marco de pruebas previamente definido, el cual se encarga de cargar los escenarios y ejecutarlos automáticamente, respetando las particularidades y requisitos establecidos en cada caso.
