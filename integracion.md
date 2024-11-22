@@ -53,8 +53,8 @@ Los datos predefinidos del pool de datos a-priori aseguran que se validen casos 
 ### Ventajas del enfoque basado en JSON
 El uso de configuraciones JSON permite:
 
-**Claridad y estructura: **Cada escenario está definido con una descripción, estrategia y datos asociados.
-**Escalabilidad: **Es fácil añadir nuevos casos de prueba sin afectar la organización existente.
+**Claridad y estructura: ** Cada escenario está definido con una descripción, estrategia y datos asociados.
+**Escalabilidad: ** Es fácil añadir nuevos casos de prueba sin afectar la organización existente.
 **Automatización:** Herramientas como Faker pueden integrarse para generar datos dinámicos directamente desde los JSON.
 
 Ejemplo de un conjunto de configuraciones JSON
