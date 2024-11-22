@@ -5,9 +5,12 @@ En las pruebas diseñadas, se implementan tres estrategias clave para generar y 
 Esta estrategia utiliza un dato predefinido para representar casos comunes y esperados. Los datos son conocidos y estáticos, facilitando la validación de resultados esperados y la repetibilidad de las pruebas.
 
 **Ejemplo en el JSON de configuración:**
-`{`
-    `"description": "Configurar un título válido",`
-    `"strategy": "priori",`
-    `"data": "Introducción al SEO"`
-`}`
+<br>
+`
+{
+    "description": "Configurar un título válido",
+    "strategy": "priori",
+    "data": "Introducción al SEO"
+}
+`
 Este JSON describe un escenario en el que el sistema valida un título usando un único dato predefinido.
