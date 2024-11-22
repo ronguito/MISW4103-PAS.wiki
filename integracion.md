@@ -67,13 +67,13 @@ Ejemplo de un conjunto de configuraciones JSON
     },
     {
         "description": "Configurar un título válido",
-        "strategy": "dynamic_pool",
-        "data": "faker.lorem.sentence()"
+        "strategy": "pool",
+        "data": ["Mi tiene nueva","Mi primera tienda","La tienda del futuro"]
     },
     {
         "description": "Configurar un título inválido",
         "strategy": "random",
-        "data": "<script>alert('malicioso')</script>"
+        "data": "company.buzzNoun"
     }
 ]
 ```
