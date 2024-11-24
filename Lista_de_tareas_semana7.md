@@ -6,7 +6,7 @@
 - [x] Definición de los escenarios
 - [x] Estudiar herramientas de generación de datos
 - [x] Modificar los scripts para que carguen los datos.
-- [ ] Generar los datos para cada uno de los escenarios.
+- [x] Generar los datos para cada uno de los escenarios.
 - [ ] En el readme se detallan las instrucciones para ejecutar los escenarios.
 
 ---
