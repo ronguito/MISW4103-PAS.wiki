@@ -12,10 +12,10 @@
 ---
 
 ### 2. **Descripción de las estrategias(20 puntos)**
-- [ ] Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas:
-- [ ] pool de datos a-priori.
-- [ ] pool de datos (pseudo).
-- [ ] aleatorio dinámico y escenario aleatorio.
+- [x] Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas:
+- [x] pool de datos a-priori.
+- [x] pool de datos (pseudo).
+- [x] aleatorio dinámico y escenario aleatorio.
 
 ### 3. **Registro de incidencias (20 puntos)**
 - [ ] Reportar 10 defectos por manejo de datos inválidos
