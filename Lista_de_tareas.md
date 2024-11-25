@@ -1,13 +1,20 @@
 # Plan de Trabajo - Automatización de Pruebas de Validación de Datos en GHOST
 
-## Lista de Tareas
+## Lista de Tareas Semana 8
+
+### 1. **Nombre de actividad(xx puntos)**
+- [ ] Tarea
+
+
+
+## Lista de Tareas Semana 7
 
 ### 1. **Código de los escenarios(60 puntos)**
 - [x] Definición de los escenarios
 - [x] Estudiar herramientas de generación de datos
 - [x] Modificar los scripts para que carguen los datos.
 - [x] Generar los datos para cada uno de los escenarios.
-- [ ] En el readme se detallan las instrucciones para ejecutar los escenarios.
+- [x] En el readme se detallan las instrucciones para ejecutar los escenarios.
 
 ---
 
