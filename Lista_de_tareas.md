@@ -32,7 +32,6 @@
 ### 7. **Registro de incidencias (10 puntos)**
 - [ ] Se registran 20 issues para la ABP.
 
-Se reportan, en el sistema de registro de incidencias, por lo menos 20 issues para la versión bajo pruebas. [10 puntos]
 
 ## Lista de Tareas Semana 7
 
