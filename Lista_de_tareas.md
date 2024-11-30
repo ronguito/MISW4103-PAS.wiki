@@ -3,11 +3,11 @@
 ## Lista de Tareas Semana 8
 
 ### 1. **Actualizar la estrategia de pruebas(0 puntos)**
-- [ ] Usar la plantilla
-- [ ] Definir un presupuesto
+- [x] Usar la plantilla
+- [x] Definir un presupuesto
 
 ### 2. **Coherencia entre el presupuesto y la estrategia(10 puntos)**
-- [ ] Usar la plantilla
+- [x] Usar la plantilla
 
 ### 3. **Pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos. (10 puntos)**
 - [ ] Pruebas manuales
