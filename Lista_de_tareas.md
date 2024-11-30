@@ -10,14 +10,14 @@
 - [x] Usar la plantilla
 
 ### 3. **Pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos. (10 puntos)**
-- [ ] Pruebas manuales
+- [x] Pruebas manuales
 - [x] Pruebas exploratorias
 - [x] Pruebas E2E
 - [x] Pruebas VRT
 - [ ] Pruebas Validación de datos
 
 ### 3. **Inventario de pruebas manuales (10 puntos)**
-- [ ] Usar el archivo de Excel
+- [x] Usar el archivo de Excel
 
 ### 4. **Código que soporta la ejecución de la estrategia de pruebas (10 puntos)**
 - [ ] Incluir el link de repositorio
@@ -34,7 +34,7 @@
 - [ ] Coherencia entre el video y la estrategia.
 
 ### 7. **Registro de incidencias (10 puntos)**
-- [ ] Se registran 20 issues para la ABP.
+- [x] Se registran 20 issues para la ABP.
 
 
 ## Lista de Tareas Semana 7
@@ -55,5 +55,5 @@
 - [x] aleatorio dinámico y escenario aleatorio.
 
 ### 3. **Registro de incidencias (20 puntos)**
-- [ ] Reportar 10 defectos por manejo de datos inválidos
+- [x] Reportar 10 defectos por manejo de datos inválidos
 
