@@ -14,24 +14,24 @@
 - [x] Pruebas exploratorias
 - [x] Pruebas E2E
 - [x] Pruebas VRT
-- [ ] Pruebas Validación de datos
+- [x] Pruebas Validación de datos
 
 ### 3. **Inventario de pruebas manuales (10 puntos)**
 - [x] Usar el archivo de Excel
 
 ### 4. **Código que soporta la ejecución de la estrategia de pruebas (10 puntos)**
-- [ ] Incluir el link de repositorio
+- [x] Incluir el link de repositorio
 
 ### 5. **Código Funcional (35 puntos)**
-- [ ] El código es funcional.
-- [ ] El readme detalla las instrucciones.
-- [ ] Las instrucciones ejecutan el código.
+- [x] El código es funcional.
+- [x] El readme detalla las instrucciones.
+- [x] Las instrucciones ejecutan el código.
 
 ### 6. **Video de presentación (25 puntos)**
-- [ ] Se describe la estrategia de pruebas.
-- [ ] Los resultados de la estrategia de la semana 1.
-- [ ] Análisis de pros y contras de herramientas.
-- [ ] Coherencia entre el video y la estrategia.
+- [x] Se describe la estrategia de pruebas.
+- [x] Los resultados de la estrategia de la semana 1.
+- [x] Análisis de pros y contras de herramientas.
+- [x] Coherencia entre el video y la estrategia.
 
 ### 7. **Registro de incidencias (10 puntos)**
 - [x] Se registran 20 issues para la ABP.
